@@ -8,9 +8,7 @@
   "main": "index.js",
   "scripts": {
     "api:dev": "pnpm --filter api run start:dev",
-    
     "admin:dev": "pnpm --filter admin run dev",
-
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],

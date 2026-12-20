@@ -13,7 +13,8 @@ export default function Home() {
   const geto = store(s => s.geto)
 
   const hand = async () => {
-    const req = await fetch("http://localhost:3000/api/owners")
+    console.log("req")
+    const req = await fetch("http://127.0.0.1:3000/api/owners")
     console.log(await req.json())
   }
 
