@@ -1,7 +1,7 @@
 .git
 .gitignore
 
-dist
-
 node_modules
+
+dist
 .next
