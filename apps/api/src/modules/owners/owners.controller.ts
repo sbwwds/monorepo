@@ -7,11 +7,11 @@ export class OwnersController {
 
   @Get('ok')
   ok() {
-    return 'ok';
+    return { status: 'ok' };
   }
 
   @Get()
-  all() {
-    return this.ownersService.all();
+  ga() {
+    return this.ownersService.ga();
   }
 }

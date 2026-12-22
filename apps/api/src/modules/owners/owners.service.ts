@@ -3,7 +3,7 @@ import { db } from '@repo/prisma';
 
 @Injectable()
 export class OwnersService {
-  async all() {
+  async ga() {
     return db.orm.public.Owner.all();
   }
 }
