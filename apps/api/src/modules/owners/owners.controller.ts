@@ -5,8 +5,13 @@ import { OwnersService } from './owners.service.js';
 export class OwnersController {
   constructor(private readonly ownersService: OwnersService) {}
 
+  @Get('ok')
+  ok() {
+    return 'ok';
+  }
+
   @Get()
   all() {
-    return [{ a: 1 }, { a: 1 }, { a: 1 }, { a: 1 }, { a: 1 }];
+    return this.ownersService.all();
   }
 }
