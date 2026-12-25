@@ -30,25 +30,22 @@ export default function Home() {
 
   return (
     <form
-      style={{
-        display: "grid",
-        gap: "16px",
-        width: "500px",
-        margin: "16px",
-      }}
+      className="grid gap-4 w-96 m-4"
       onSubmit={hand}
     >
       <label htmlFor="">
         <input
-          style={{
-            width: "100%",
-            border: "1px solid",
-          }}
+          className="w-full h-9 border rounded-md"
           type="text"
           name="url"
         />
       </label>
-      <button type="submit">call</button>
+      <button
+        className="bg-blue-500 text-white rounded-full w-16 h-9"
+        type="submit"
+      >
+        call
+      </button>
       {JSON.stringify(dt)}
     </form>
   )
