@@ -22,8 +22,9 @@ export default function App() {
               type="color"
               onChange={hand}
             />
-          </div>
 
+            <div>power by caddy</div>
+          </div>
           <Loading fallback={<main class="px-4 py-12">Loading…</main>}>
             {props.children}
           </Loading>
