@@ -7,7 +7,7 @@ ENV PNPM_HOME="/pnpm"
 ENV PATH="$PNPM_HOME/bin:$PATH"
 RUN sed -i 's#https://cdn.alpinelinux.org#https://mirrors.tuna.tsinghua.edu.cn/alpine#g' /etc/apk/repositories
 RUN apk add curl
-RUN curl -fsSL https://get.pnpm.io/install.sh | env PNPM_VERSION=12.30.1 sh -
+RUN curl -fsSL https://get.pnpm.io/install.sh | env PNPM_VERSION=12.31.0 sh -
 RUN pnpm config set registry https://registry.npmmirror.com
 
 FROM nodeenv AS deps

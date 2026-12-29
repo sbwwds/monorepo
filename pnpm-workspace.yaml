@@ -4,5 +4,5 @@ packages:
 allowBuilds:
   esbuild: true
 permissions:
-  '@prisma/orm-postgres':
+  "@prisma/orm-postgres":
     skills: false

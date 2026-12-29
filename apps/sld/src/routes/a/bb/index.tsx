@@ -1,4 +1,4 @@
-import { paths } from "~/router"
+import { paths } from "@/router"
 
 export default function bb_index() {
   return (

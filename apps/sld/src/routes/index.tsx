@@ -1,5 +1,5 @@
+import { paths } from "@/router"
 import { Title } from "@solidjs/meta"
-import { paths } from "~/router"
 
 export default function index() {
   return (

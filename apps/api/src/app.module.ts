@@ -1,5 +1,5 @@
-import { Module } from '@nestjs/common';
-import { OwnersModule } from './mods/owners/owners.module.js';
+import { Module } from "@nestjs/common"
+import { OwnersModule } from "./mods/owners/owners.module.js"
 
 @Module({
   imports: [OwnersModule],

@@ -1,7 +1,7 @@
-import { createSignal } from 'solid-js';
+import { createSignal } from "solid-js"
 
 export default function Counter() {
-  const [count, setCount] = createSignal(0);
+  const [count, setCount] = createSignal(0)
   return (
     <button
       class="cursor-pointer rounded border border-slate-300 px-6 py-2 text-base hover:bg-slate-100"
@@ -10,5 +10,5 @@ export default function Counter() {
     >
       Clicks: {count()}
     </button>
-  );
+  )
 }

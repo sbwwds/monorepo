@@ -1,6 +1,6 @@
 "use client"
 
-import React from "react"
+import type React from "react"
 import { create } from "zustand"
 import { combine } from "zustand/middleware"
 
