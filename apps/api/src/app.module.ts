@@ -1,8 +1,8 @@
 import { Module } from '@nestjs/common';
-import { OwnersModule } from './modules/owners/owners.module.js';
+import { OwnersModule } from './mods/owners/owners.module.js';
 
 @Module({
-  imports: [ OwnersModule],
+  imports: [OwnersModule],
   controllers: [],
   providers: [],
 })
