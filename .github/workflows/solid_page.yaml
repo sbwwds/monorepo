@@ -1,4 +1,4 @@
-name: Deploy solid static content to Pages
+name: gh_page sld
 
 on:
   workflow_dispatch:
@@ -28,8 +28,8 @@ jobs:
           version: 12.31.0
           runtime: node@26
 
-      - name: Build Solid
-        run: pnpm --filter sld build
+      - name: Build sld
+        run: pnpm --filter sld build -- --base=/${GITHUB_REPOSITORY#*/}/
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
