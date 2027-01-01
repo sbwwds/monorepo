@@ -26,10 +26,12 @@ jobs:
       - name: Build sld
         run: pnpm --filter sld build
 
+      - name: Install Wrangler
+        run: pnpm add -w wrangler@4
+
       - name: Deploy to cf_page
         uses: cloudflare/wrangler-action@v4
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          packageManager: npm
           command: pages deploy apps/sld/dist/client --project-name=sld
