@@ -27,7 +27,7 @@ jobs:
         run: pnpm --filter sld build
 
       - name: Install Wrangler
-        run: pnpm add -w wrangler@4
+        run: pnpm add -w --allow-build=workerd wrangler@4
 
       - name: Deploy to cf_page
         uses: cloudflare/wrangler-action@v4
